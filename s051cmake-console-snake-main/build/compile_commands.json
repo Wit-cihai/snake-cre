@@ -1,0 +1,44 @@
+[
+{
+  "directory": "D:/snakeap/3/s051cmake-console-snake-main/build",
+  "command": "D:\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\main.dir\\src\\main.cpp.obj -c D:\\snakeap\\3\\s051cmake-console-snake-main\\src\\main.cpp",
+  "file": "D:/snakeap/3/s051cmake-console-snake-main/src/main.cpp",
+  "output": "CMakeFiles/main.dir/src/main.cpp.obj"
+},
+{
+  "directory": "D:/snakeap/3/s051cmake-console-snake-main/build",
+  "command": "D:\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\main.dir\\src\\Game.cpp.obj -c D:\\snakeap\\3\\s051cmake-console-snake-main\\src\\Game.cpp",
+  "file": "D:/snakeap/3/s051cmake-console-snake-main/src/Game.cpp",
+  "output": "CMakeFiles/main.dir/src/Game.cpp.obj"
+},
+{
+  "directory": "D:/snakeap/3/s051cmake-console-snake-main/build",
+  "command": "D:\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\main.dir\\src\\Snake.cpp.obj -c D:\\snakeap\\3\\s051cmake-console-snake-main\\src\\Snake.cpp",
+  "file": "D:/snakeap/3/s051cmake-console-snake-main/src/Snake.cpp",
+  "output": "CMakeFiles/main.dir/src/Snake.cpp.obj"
+},
+{
+  "directory": "D:/snakeap/3/s051cmake-console-snake-main/build",
+  "command": "D:\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\main.dir\\src\\Food.cpp.obj -c D:\\snakeap\\3\\s051cmake-console-snake-main\\src\\Food.cpp",
+  "file": "D:/snakeap/3/s051cmake-console-snake-main/src/Food.cpp",
+  "output": "CMakeFiles/main.dir/src/Food.cpp.obj"
+},
+{
+  "directory": "D:/snakeap/3/s051cmake-console-snake-main/build",
+  "command": "D:\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\main.dir\\src\\Renderer.cpp.obj -c D:\\snakeap\\3\\s051cmake-console-snake-main\\src\\Renderer.cpp",
+  "file": "D:/snakeap/3/s051cmake-console-snake-main/src/Renderer.cpp",
+  "output": "CMakeFiles/main.dir/src/Renderer.cpp.obj"
+},
+{
+  "directory": "D:/snakeap/3/s051cmake-console-snake-main/build",
+  "command": "D:\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\main.dir\\src\\Input.cpp.obj -c D:\\snakeap\\3\\s051cmake-console-snake-main\\src\\Input.cpp",
+  "file": "D:/snakeap/3/s051cmake-console-snake-main/src/Input.cpp",
+  "output": "CMakeFiles/main.dir/src/Input.cpp.obj"
+},
+{
+  "directory": "D:/snakeap/3/s051cmake-console-snake-main/build",
+  "command": "D:\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\main.dir\\src\\SaveSystem.cpp.obj -c D:\\snakeap\\3\\s051cmake-console-snake-main\\src\\SaveSystem.cpp",
+  "file": "D:/snakeap/3/s051cmake-console-snake-main/src/SaveSystem.cpp",
+  "output": "CMakeFiles/main.dir/src/SaveSystem.cpp.obj"
+}
+]

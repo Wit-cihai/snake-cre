@@ -1,0 +1,10 @@
+score 60
+direction 1
+headX 4
+headY 13
+fruitX 6
+fruitY 18
+nTail 7
+tail 4,13 5,13 6,13 7,13 8,13 9,13 10,13
+isPause 0
+isFullWidth 1

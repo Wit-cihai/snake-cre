@@ -1,0 +1,6 @@
+D:/snakeap/3/s051cmake-console-snake-main/build/CMakeFiles/main.dir
+D:/snakeap/3/s051cmake-console-snake-main/build/CMakeFiles/package.dir
+D:/snakeap/3/s051cmake-console-snake-main/build/CMakeFiles/package_source.dir
+D:/snakeap/3/s051cmake-console-snake-main/build/CMakeFiles/test.dir
+D:/snakeap/3/s051cmake-console-snake-main/build/CMakeFiles/edit_cache.dir
+D:/snakeap/3/s051cmake-console-snake-main/build/CMakeFiles/rebuild_cache.dir
